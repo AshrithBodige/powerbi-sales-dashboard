@@ -1,4 +1,4 @@
-# powerbi-sales-dashboard
+# "PowerBI-sales-dashboard"
 Interactive Sales Dashboard build using power BI to analyze sales, profit, quantity and orders.
 
 ![Dashboard](dashboard.png)
